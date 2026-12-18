@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 048584723f182454a9d71fe52243f47b, type: 3}
+  m_Name: Scope02
+  m_EditorClassIdentifier: Assembly-CSharp::GunItem
+  red: {fileID: 2800000, guid: e97ddf790e85d4745988cdef1aadb68b, type: 3}
+  green: {fileID: 2800000, guid: d017821c6591c6a429a75f151224ca7a, type: 3}
+  purple: {fileID: 2800000, guid: 3066d284d72f36e47b77b5f13f231099, type: 3}
+  sand: {fileID: 2800000, guid: da8c6a01ba840764c9b99758567d8a72, type: 3}
+  statMultiplier1: 1
+  statMultiplier2: 1
+  statMultiplier3: 1
+  statMultiplier4: 1
+  statMultiplier5: 1
+  statMultiplier6: 1

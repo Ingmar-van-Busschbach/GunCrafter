@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fdae864ca3f289b4f9cb91b72abbc029, type: 3}
+  m_Name: Receivers
+  m_EditorClassIdentifier: Assembly-CSharp::GunPart
+  gunItems:
+  - {fileID: 11400000, guid: e2b983b35a0582b4892f1948fd8a937f, type: 2}
+  - {fileID: 11400000, guid: 1d9bbd8dc783c4c49964114aed03b844, type: 2}
+  - {fileID: 11400000, guid: 29d07b1d8c7fd4541b682352eb81718f, type: 2}
+  - {fileID: 11400000, guid: a8d39d6cb5a5f8147b20d07959d7274b, type: 2}
+  - {fileID: 11400000, guid: 7218d8771198e1849a34c314f43b6345, type: 2}
+  - {fileID: 11400000, guid: 8578db454244f254396b81209e04a29e, type: 2}
+  - {fileID: 11400000, guid: 261ba04ec5f05c24fb841916ee21455b, type: 2}

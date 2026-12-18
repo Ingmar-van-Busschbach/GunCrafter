@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fdae864ca3f289b4f9cb91b72abbc029, type: 3}
+  m_Name: Stocks
+  m_EditorClassIdentifier: Assembly-CSharp::GunPart
+  gunItems:
+  - {fileID: 11400000, guid: d1de684a86b140a47bf9393a4ed1058f, type: 2}
+  - {fileID: 11400000, guid: e2848a91e34be4e4b8a0b8d404944da0, type: 2}
+  - {fileID: 11400000, guid: 889d4449dac91f445808d7e2fff67302, type: 2}
+  - {fileID: 11400000, guid: 91b3852e4fb0b7949bb88b3a53b7d9b4, type: 2}
+  - {fileID: 11400000, guid: ef552d6a49e59964bbac610369ae05cf, type: 2}
+  - {fileID: 11400000, guid: 28e9b954556e035439e96f55b40d7d5c, type: 2}
+  - {fileID: 11400000, guid: fddc8813bff9a8c48a7de211dcd27947, type: 2}
+  - {fileID: 11400000, guid: ac0cf7e41330f9042acbbdd8c926e43c, type: 2}

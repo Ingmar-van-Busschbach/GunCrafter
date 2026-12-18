@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fdae864ca3f289b4f9cb91b72abbc029, type: 3}
+  m_Name: Barrels
+  m_EditorClassIdentifier: Assembly-CSharp::GunPart
+  gunItems:
+  - {fileID: 11400000, guid: 5170666a5a1325448837a1d7d94b87ed, type: 2}
+  - {fileID: 11400000, guid: 1addd530048a8264e85be912dffc9be1, type: 2}
+  - {fileID: 11400000, guid: 812c91bc05c4e92469d4790d0012541e, type: 2}
+  - {fileID: 11400000, guid: ff3fd012ce5b9c249badc3035c27b466, type: 2}
+  - {fileID: 11400000, guid: aa9a3d37bf6ce494d9a6b99193b7c8d6, type: 2}
+  - {fileID: 11400000, guid: 026a7af580087f947a7ca02ef891c32a, type: 2}
+  - {fileID: 11400000, guid: 85aedd8b2be419e45baa64768eac854a, type: 2}
+  - {fileID: 11400000, guid: 4a4cf8590aa31db49922cc0711cf76b3, type: 2}

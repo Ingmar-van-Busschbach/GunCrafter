@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 048584723f182454a9d71fe52243f47b, type: 3}
+  m_Name: Barrel_Rail
+  m_EditorClassIdentifier: Assembly-CSharp::GunPart
+  red: {fileID: 2800000, guid: d3377fef5db6ece4b94e15bc599877f7, type: 3}
+  green: {fileID: 2800000, guid: 1307a79a6b8398541a3de3fb8d0f1c36, type: 3}
+  purple: {fileID: 2800000, guid: 489d9ad6c7a0d1c4cae1c2a207d0d15e, type: 3}
+  sand: {fileID: 2800000, guid: 8c62d477f7d00e24aa2a7098c698207e, type: 3}
+  damageMultiplier: 1
+  multishotMultiplier: 1
+  attackDelayMultiplier: 1.2
+  explosionRadiusMultiplier: 0
+  movementSpeedMultiplier: 0.9
+  velocityMultiplier: 2
+  accuracyMultiplier: 0

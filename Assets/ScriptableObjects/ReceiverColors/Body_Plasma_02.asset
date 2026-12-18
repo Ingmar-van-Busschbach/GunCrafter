@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 048584723f182454a9d71fe52243f47b, type: 3}
+  m_Name: Body_Plasma_02
+  m_EditorClassIdentifier: Assembly-CSharp::GunItem
+  red: {fileID: 2800000, guid: 60a252d28aa5c1b48bc804a921844ea6, type: 3}
+  green: {fileID: 2800000, guid: a4898b4028187124abf6ac7fc343da89, type: 3}
+  purple: {fileID: 2800000, guid: fb5f842f134385041af605970a2b9f91, type: 3}
+  sand: {fileID: 2800000, guid: ef95e861b4cc2704e97316909aa4d334, type: 3}
+  damageMultiplier: 5
+  multishotMultiplier: 1
+  attackDelayMultiplier: 1
+  explosionRadiusMultiplier: 5
+  movementSpeedMultiplier: 1
+  velocityMultiplier: 1
+  accuracyMultiplier: 1

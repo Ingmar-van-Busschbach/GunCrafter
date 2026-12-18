@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 048584723f182454a9d71fe52243f47b, type: 3}
+  m_Name: Barrel_Heavy_Short
+  m_EditorClassIdentifier: Assembly-CSharp::GunPart
+  red: {fileID: 2800000, guid: d403ad1619958344b92ead292820894b, type: 3}
+  green: {fileID: 2800000, guid: e1ec427f0e6ff12448655e39ee283b2d, type: 3}
+  purple: {fileID: 2800000, guid: 322b9da24a81c1d4c8c4f21edd846739, type: 3}
+  sand: {fileID: 2800000, guid: 8e5df13eec8006f469ec572ffe4972ac, type: 3}
+  damageMultiplier: 1.25
+  multishotMultiplier: 1
+  attackDelayMultiplier: 0.8
+  explosionRadiusMultiplier: 1
+  movementSpeedMultiplier: 0.9
+  velocityMultiplier: 0.8
+  accuracyMultiplier: 1.2
